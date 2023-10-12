@@ -53,3 +53,21 @@ tr:hover {
 ol li, ul li {
     margin-bottom: 15px;
 }
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.footer-images {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+h1, h2, h3 {
+    color: #000000;
+    text-shadow: 2px 2px 4px #ff0c0c;
+}
