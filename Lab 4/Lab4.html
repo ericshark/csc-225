@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bean Counter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="beanCounterApp">
+        <h1>Bean Counter</h1>
+        <p>Figuring the price of espresso drinks so baristas can have time to chat.</p>
+        <form name="Bean">
+            <table>
+           
+                <tr>
+                    <td><input type="button" value="1" onclick="setNumberOfCoffees(1)" /></td>
+                    <td><input type="button" value="2" onclick="setNumberOfCoffees(2)" /></td>
+                    <td><input type="button" value="3" onclick="setNumberOfCoffees(3)" /></td>
+                    <td><input type="button" value="4" onclick="setNumberOfCoffees(4)" /></td>
+                </tr>
+
+                <tr>
+                    <td><input type="button" value="S" onclick="setSize(8)" /></td>
+                    <td><input type="button" value="T" onclick="setSize(12)" /></td>
+                    <td><input type="button" value="G" onclick="setSize(16)" /></td>
+                </tr>
+
+                <tr>
+                    <td><input type="button" value="Espresso" onclick="setStyle('espresso')" /></td>
+                    <td><input type="button" value="Latte" onclick="setStyle('latte')" /></td>
+                    <td><input type="button" value="Cappuccino" onclick="setStyle('cappuccino')" /></td>
+                    <td><input type="button" value="Americano" onclick="setStyle('americano')" /></td>
+                </tr>
+                <tr>
+                    <td><input type="button" value="Clear" onclick="clearOrder()" /></td>
+                    <td colspan="2"><input type="button" value="Total" onclick="calculateTotal()" /></td>
+                    <td><input type="text" name="price" disabled value="0.00" /></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
